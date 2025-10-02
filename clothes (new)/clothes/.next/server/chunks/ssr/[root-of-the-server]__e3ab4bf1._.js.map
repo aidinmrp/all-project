@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/ASUS/Desktop/clothes/app/page.js"],"sourcesContent":["import Hero from \"@/components/Hero/Hero\";\nimport { getFetch } from \"@/utils/fetch\";\n\n\nexport default async function Home() {\n   const herobanners = await getFetch(\"/heroes\");\n  return <>\n\n    <Hero  herobanners = {herobanners}  />\n    <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />\n  </>;\n}\n"],"names":[],"mappings":";;;;;;;;;AACA;;;;AAGe,eAAe;IAC3B,MAAM,cAAc,MAAM,CAAA,GAAA,8GAAA,CAAA,WAAQ,AAAD,EAAE;IACpC,qBAAO;;0BAEL,8OAAC;gBAAM,aAAe;;;;;;0BACtB,8OAAC;;;;;0BAAK,8OAAC;;;;;0BAAK,8OAAC;;;;;0BAAK,8OAAC;;;;;0BAAK,8OAAC;;;;;0BAAK,8OAAC;;;;;0BAAK,8OAAC;;;;;0BAAK,8OAAC;;;;;0BAAK,8OAAC;;;;;0BAAK,8OAAC;;;;;0BAAK,8OAAC;;;;;0BAAK,8OAAC;;;;;0BAAK,8OAAC;;;;;0BAAK,8OAAC;;;;;0BAAK,8OAAC;;;;;0BAAK,8OAAC;;;;;0BAAK,8OAAC;;;;;0BAAK,8OAAC;;;;;0BAAK,8OAAC;;;;;0BAAK,8OAAC;;;;;;;AAEvH","debugId":null}}]
+}

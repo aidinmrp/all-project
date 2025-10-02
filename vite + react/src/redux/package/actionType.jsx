@@ -1,0 +1,1 @@
+export const SET_PACKAGE = 'SET_PACKAGE'

@@ -1,0 +1,16 @@
+{
+  "node": {
+    "7f9e43ef76b05fbad419914d38a48afdea40407c1c": {
+      "workers": {
+        "app/contact-us/page": {
+          "moduleId": "[project]/.next-internal/server/app/contact-us/page/actions.js { ACTIONS_MODULE0 => \"[project]/action/contact.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/contact-us/page": "action-browser"
+      }
+    }
+  },
+  "edge": {}
+}

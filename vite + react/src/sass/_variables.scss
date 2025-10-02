@@ -1,0 +1,12 @@
+@theme {
+
+    --font-primary: "vazir", sans-serif;
+    --color-primary: #4f46e5;
+}
+
+.container {
+    
+    @apply mx-auto px-6 py-4 sm:max-w-[54rem]  md:max-w-[67rem] md:px-8 lg:max-w-[76rem] lg:px-10  ;
+    
+}
+

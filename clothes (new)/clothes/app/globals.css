@@ -1,0 +1,95 @@
+@import 'tailwindcss';
+@import '../scss/variables.scss';
+@import '../scss/btn.scss';
+@import 'tailwind-scrollbar-hide/v4';
+
+/* @import 'tailwind-scrollbar-hide/v4'; */
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+
+
+
+@font-face {
+  font-family: "iranSans-light";
+  src: url(/fonts/IRANSansX-Light.woff2) format("woff2"),
+       url(/fonts/IRANSansX-Light.woff) format("woff"),
+       url(/fonts/IRANSansX-Light.ttf) format("truetype"),
+       url(/fonts/IRANSansX-Light.otf) format("opentype");
+}
+
+@font-face {
+  font-family: "iranSans-medium";
+  src: url(/fonts/IRANSansX-Medium.woff2) format("woff2"),
+       url(/fonts/IRANSansX-Medium.woff) format("woff"),
+       url(/fonts/IRANSansX-Medium.ttf) format("truetype"),
+       url(/fonts/IRANSansX-Medium.otf) format("opentype");
+}
+
+@font-face {
+  font-family: "iranSans-regular";
+  src: url(/fonts/IRANSansX-Regular.woff2) format("woff2"),
+       url(/fonts/IRANSansX-Regular.woff) format("woff"),
+       url(/fonts/IRANSansX-Regular.ttf) format("truetype"),
+       url(/fonts/IRANSansX-Regular.otf) format("opentype");
+}
+@font-face {
+  font-family: "iranSans-bold";
+  src: url(/fonts/IRANSansX-Bold.woff2) format("woff2"),
+       url(/fonts/IRANSansX-Bold.woff) format("woff"),
+       url(/fonts/IRANSansX-Bold.ttf) format("truetype"),
+       url(/fonts/IRANSansX-Bold.otf) format("opentype");
+}
+@font-face {
+  font-family: "iranSans-black";
+  src: url(/fonts/IRANSansX-Black.woff2) format("woff2"),
+       url(/fonts/IRANSansX-Black.woff) format("woff"),
+       url(/fonts/IRANSansX-Black.ttf) format("truetype"),
+       url(/fonts/IRANSansX-Black.otf) format("opentype");
+}
+@font-face {
+  font-family: "iranSans-num-bold";
+  src: url(/fonts/IRANSansXFaNum-Bold.woff2) format("woff2"),
+       url(/fonts/IRANSansXFaNum-Bold.woff) format("woff"),
+       url(/fonts/IRANSansXFaNum-Bold.ttf) format("truetype"),
+}
+@font-face {
+  font-family: "iranSans-num-light";
+  src: url(/fonts/IRANSansXFaNum-Light.woff2) format("woff2"),
+       url(/fonts/IRANSansXFaNum-Light.woff) format("woff"),
+       url(/fonts/IRANSansXFaNum-Light.ttf) format("truetype"),
+}
+@font-face {
+  font-family: "iranSans-num-medium";
+  src: url(/fonts/IRANSansXFaNum-Medium.woff2) format("woff2"),
+       url(/fonts/IRANSansXFaNum-Medium.woff) format("woff"),
+       url(/fonts/IRANSansXFaNum-Medium.ttf) format("truetype"),
+}
+@font-face {
+  font-family: "iranSans-num-regular";
+  src: url(/fonts/IRANSansXFaNum-Regular.woff2) format("woff2"),
+       url(/fonts/IRANSansXFaNum-Regular.woff) format("woff"),
+       url(/fonts/IRANSansXFaNum-Regular.ttf) format("truetype"),
+}
+
+
+
+.swiper-pagination-bullet {
+  border-radius: 50%;       
+  width: 7px !important;
+  height: 7px !important;
+  background-color: #aaa !important;
+  opacity: 1 !important;
+  transition: all 0.3s ease;
+  margin-bottom: 10px ;
+}
+
+
+.swiper-pagination-bullet-active {
+  width: 20px !important;
+  height: 7px !important;          
+  border-radius: 0.5rem !important;  
+  background-color: #fff !important;
+  transition: all 0.3s ease;
+}
+
+

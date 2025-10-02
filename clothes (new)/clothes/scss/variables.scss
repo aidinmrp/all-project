@@ -1,0 +1,63 @@
+@theme {
+  --font-iranSans-light: "iranSans-light", sans-serif;
+  --font-iranSans-medium: "iranSans-medium", sans-serif;
+  --font-iranSans-regular: "iranSans-regular", sans-serif;
+  --font-iranSans-bold: "iranSans-bold", sans-serif;
+  --font-iranSans-black: "iranSans-black", sans-serif;
+  --font-iranSans-num-bold: "iranSans-num-bold", sans-serif;
+  --font-iranSans-num-light: "iranSans-num-light", sans-serif;
+  --font-iranSans-num-medium: "iranSans-num-medium", sans-serif;
+  --font-iranSans-num-regular: "iranSans-num-regular", sans-serif;
+
+  --color-primary-light: #fff;     
+  --color-primary-soft: #fefae0;            
+  --color-primary-muted: #faedcd;                  
+  --color-accent: #d4a373;    
+  --color-title : #E76F51;                      
+  --color-title-secondary : #7c3e18;                    
+  --color-secondary-light: #e9edc9;   
+  --color-secondary-muted: #ccd5ae;    
+  --color-text-primary: #333333;                    
+  --color-hover: #b87145;                 
+  --color-primary-hover: #eacfa5 ;
+  --color-category: #eae1d1 ;
+  --color-category-dark : #4f4d45 ;
+
+  --color-success: #7bae7f;
+  --color-warning: #f2c94c;
+  --color-error: #e26d5c;
+
+  --color-black-200: #313131;
+  --color-black-300: #1f1f1f;
+  --color-primary-gray: #5F6368;
+  --text-12px : 12px ;
+}
+
+body {
+  font-family: var(--font-iranSans-num-regular);
+  
+
+}
+
+.container {
+  @apply mx-auto px-4 py-3.5 sm:max-w-[54rem]  md:max-w-[67rem] md:px-8 lg:max-w-[78rem] lg:px-6;
+}
+
+.transition-primary {
+  @apply transition-all duration-200 ease-in-out;
+}
+
+.shadow{
+  @apply shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1),0_-2px_4px_-2px_rgba(0,0,0,0.1)] ;
+}
+.shadow-md-white {
+  @apply shadow-[0_2px_6px_rgba(255,255,255,0.15),_0_4px_12px_rgba(255,255,255,0.1)];
+}
+
+.color-icon {
+  @apply  text-gray-500 hover:text-black dark:text-gray-400 dark:hover:text-white
+}
+
+.active-nav {
+  @apply border-b-red-400 border-b-2
+}

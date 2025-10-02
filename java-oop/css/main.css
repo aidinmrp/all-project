@@ -1,0 +1,15 @@
+@font-face {
+    font-family: 'vazir' ;
+    src: url(../fonts/vazir/Vazir-FD-WOL.eot);
+
+    src: url(../fonts/vazir/Vazir-FD-WOL.woff2) format('woff2');
+    src: url(../fonts/vazir/Vazir-FD-WOL.woff) format('woff');
+    src: url(../fonts/vazir/Vazir-FD-WOL.ttf) format('truetype');
+}
+
+
+body{
+    text-align: right !important;
+    font-family: 'vazir' !important;
+    line-height: 1.6;
+}
